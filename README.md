@@ -31,13 +31,37 @@ const mariam = {
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tensorflow,git,github,vscode&theme=dark" alt="Frontend, AI and tools"/>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tensorflow,docker,git,github,vscode&theme=dark" alt="Frontend, AI and tools"/>
 
 </div>
 
 ## 🚀 Featured Projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### 💳 Billing API
+Billing & invoicing REST API built around real payment problems: race-condition safe payments, idempotency keys and signed webhooks.
+
+`FastAPI` `PostgreSQL` `Alembic` `Docker` `pytest`
+
+[💻 Code](https://github.com/mariam-mostafa2005/billing-api)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 📲 Smart Attendance & Classroom Verification
+Team project. Backend with rotating signed QR codes, role-based access, audit log and reports.
+
+`Node.js` `Express` `PostgreSQL`
+
+[💻 Code](https://github.com/mariam-mostafa2005/smart-attendance-backend)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -60,7 +84,25 @@ Deep learning model that classifies handwritten digits.
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🗄️ University Database
+Relational database for departments, students, instructors, courses and enrollments, with diagrams and example queries.
+
+`SQL` `Database Design`
+
+[💻 Code](https://github.com/mariam-mostafa2005/database)
+
+</td>
+</tr>
 </table>
+
+### 🧩 More Work
+- 🧤 [SignGlove Backend](https://github.com/SignGlove-Team/SignGlove-Backend) (team project)
+- 🚌 [Bus App Backend](https://github.com/mariam-mostafa2005/bus-app-backend)
+- 🌐 [Network Scanner](https://github.com/mariam-mostafa2005/network-scanner)
+- 🔢 [Numerical Team Project](https://github.com/mariam-mostafa2005/Numerical-team-project)
 
 ## 📜 Certifications & Courses
 
